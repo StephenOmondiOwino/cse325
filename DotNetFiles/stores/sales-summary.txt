@@ -1,0 +1,7 @@
+Sales Summary
+----------------------------
+ Total Sales: Ksh37,844.31
+
+ Details:
+  201: Ksh15,462.32
+  202: Ksh22,381.99
